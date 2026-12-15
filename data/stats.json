@@ -1,0 +1,16 @@
+{
+ "built": "2026-12-15",
+ "routes": 2123,
+ "bySource": {
+  "tour": 54,
+  "osm": 235,
+  "tdx": 1834
+ },
+ "totalKm": 15812,
+ "foodsOnRoutes": 38809,
+ "officialFoodsOnRoutes": 2742,
+ "foodsTotal": 57808,
+ "supplies": 31628,
+ "terrainTiles": 347,
+ "withElevation": 2121
+}

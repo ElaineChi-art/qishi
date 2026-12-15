@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f3ee" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121416" media="(prefers-color-scheme: dark)">
+<meta name="description" content="騎食：全台自行車道一次看完，沿線小吃、補給、爬升與 GPX 一起規劃。選好想吃的店，自動排出最順的單車美食路線。">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="騎食">
+<meta property="og:title" content="騎食｜全台自行車道 × 沿線美食">
+<meta property="og:description" content="全台自行車道、沿線小吃與補給、吃貨路線規劃，免費、免註冊、可離線。">
+<meta property="og:image" content="icons/icon-512.png">
+<title>騎食｜全台自行車道 × 沿線美食</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="app">
+  <main id="main">
+    <!-- 探索 -->
+    <section class="page" id="pExplore" data-tab="explore">
+      <header class="hero">
+        <div class="hero-row">
+          <div>
+            <p class="eyebrow">全台自行車道 × 沿線美食</p>
+            <h1 class="brand">騎食</h1>
+          </div>
+          <button class="icon-btn" id="btnAbout" aria-label="關於與資料來源"></button>
+        </div>
+        <p class="hero-stats" id="heroStats">載入中…</p>
+        <label class="search">
+          <span class="search-ic" aria-hidden="true" data-i="search"></span>
+          <input id="q" type="search" placeholder="搜尋路線名稱、縣市、鄉鎮" autocomplete="off" enterkeyhint="search">
+        </label>
+        <div class="chips" id="filterChips" role="toolbar" aria-label="篩選"></div>
+      </header>
+      <div class="list-head"><span id="resultCount"></span><button class="link-btn" id="btnSort"></button></div>
+      <div id="routeList" class="route-list"></div>
+      <div id="listSentinel" class="sentinel"></div>
+    </section>
+
+    <!-- 地圖 -->
+    <section class="page" id="pMap" data-tab="map" hidden>
+      <div id="bigMap" class="big-map" aria-label="全台自行車道地圖"></div>
+      <div class="map-legend" id="mapLegend"></div>
+      <div class="map-fabs">
+        <button class="fab" id="fabLocate" aria-label="我的位置"></button>
+      </div>
+      <div class="peek" id="mapPeek" hidden></div>
+    </section>
+
+    <!-- 吃貨 -->
+    <section class="page" id="pFood" data-tab="food" hidden>
+      <header class="hero food-hero">
+        <p class="eyebrow">吃貨模式</p>
+        <h1 class="title">想吃什麼，就騎去吃</h1>
+        <label class="search">
+          <span class="search-ic" aria-hidden="true" data-i="search"></span>
+          <input id="fq" type="search" placeholder="搜尋店名：豆花、牛肉麵、冰…" autocomplete="off" enterkeyhint="search">
+        </label>
+        <div class="chips" id="foodChips"></div>
+      </header>
+      <div id="foodBody"></div>
+    </section>
+
+    <!-- 我的 -->
+    <section class="page" id="pMe" data-tab="me" hidden>
+      <header class="hero"><p class="eyebrow">存在這支手機上</p><h1 class="title">我的騎食</h1></header>
+      <div id="meBody"></div>
+    </section>
+
+    <!-- 路線詳情 -->
+    <section class="page detail" id="pRoute" hidden>
+      <div class="detail-map-wrap">
+        <div id="routeMap" class="route-map"></div>
+        <div class="detail-top">
+          <button class="round-btn" id="btnBack" aria-label="返回"></button>
+          <div class="detail-top-r">
+            <button class="round-btn" id="btnFav" aria-label="收藏"></button>
+            <button class="round-btn" id="btnShare" aria-label="分享"></button>
+          </div>
+        </div>
+      </div>
+      <div class="detail-body" id="routeBody"></div>
+    </section>
+
+    <!-- 吃貨行程 -->
+    <section class="page detail" id="pPlan" hidden>
+      <div class="detail-map-wrap short">
+        <div id="planMap" class="route-map"></div>
+        <div class="detail-top">
+          <button class="round-btn" id="btnPlanBack" aria-label="返回"></button>
+        </div>
+      </div>
+      <div class="detail-body" id="planBody"></div>
+    </section>
+  </main>
+
+  <button class="basket" id="basketBtn" hidden></button>
+
+  <nav class="tabbar" id="tabbar" aria-label="主選單">
+    <button data-go="#/" data-t="explore"><span class="ti" data-i="compass"></span><span>探索</span></button>
+    <button data-go="#/map" data-t="map"><span class="ti" data-i="map"></span><span>地圖</span></button>
+    <button data-go="#/food" data-t="food"><span class="ti" data-i="bowl"></span><span>吃貨</span></button>
+    <button data-go="#/me" data-t="me"><span class="ti" data-i="user"></span><span>我的</span></button>
+  </nav>
+
+  <div class="sheet-backdrop" id="sheetBackdrop" hidden></div>
+  <div class="sheet" id="sheet" role="dialog" aria-modal="true" hidden>
+    <div class="grip"><span></span></div>
+    <div id="sheetBody"></div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</div>
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="js/hours.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

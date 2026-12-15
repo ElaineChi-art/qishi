@@ -1,0 +1,37 @@
+name: 每週更新資料
+on:
+  schedule:
+    - cron: '30 19 * * 0'   # 每週一 03:30（台灣時間）
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: 安裝套件
+        run: pip install osmium pillow
+      - name: 快取高程圖磚
+        uses: actions/cache@v4
+        with:
+          path: build/cache/terrain
+          key: terrain-z12-v1
+      - name: 下載台灣 OSM 檔（Geofabrik，一週一次）並抽取
+        run: |
+          mkdir -p build/cache/osm build/cache/tdx build/cache/tour
+          curl -sfL -A "taiwan-bike-food-static-builder/1.0" -o build/cache/osm/taiwan-latest.osm.pbf https://download.geofabrik.de/asia/taiwan-latest.osm.pbf
+          python build/extract_osm.py build/cache/osm/taiwan-latest.osm.pbf build/cache/osm
+          rm build/cache/osm/taiwan-latest.osm.pbf
+      - name: 建置（重抓觀光署與 TDX）
+        run: python build/build.py --refresh
+      - name: 提交更新
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data build/cache/tdx build/cache/tour
+          git diff --cached --quiet || git commit -m "每週資料更新 $(date -u +%F)"
+          git push

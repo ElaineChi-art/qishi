@@ -1,0 +1,4637 @@
+﻿{
+  "UpdateTime": "2026-12-15T02:30:35+08:00",
+  "UpdateInterval": 86400,
+  "Language": "Zh_tw",
+  "ProviderID": "A15010000H",
+  "RestaurantServiceTimes": [
+    {
+      "RestaurantID": "Restaurant_376480000A_000001",
+      "RestaurantName": "老胡麵館",
+      "ServiceTimes": [
+        {
+          "Name": "上午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "14:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "下午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "17:00:00",
+          "EndTime": "19:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "公休日",
+          "Description": "",
+          "ServiceDays": [
+            "Monday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000002",
+      "RestaurantName": "成都生活美食館",
+      "ServiceTimes": [
+        {
+          "Name": "上午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "14:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "下午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "17:00:00",
+          "EndTime": "21:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000003",
+      "RestaurantName": "望溪樓素食餐廳",
+      "ServiceTimes": [
+        {
+          "Name": "上午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "14:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "下午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "17:00:00",
+          "EndTime": "20:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "公休日",
+          "Description": "",
+          "ServiceDays": [
+            "Wednesday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000004",
+      "RestaurantName": "木茶房餐廳",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "10:00:00",
+          "EndTime": "17:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000005",
+      "RestaurantName": "阿滿姨庄腳菜",
+      "ServiceTimes": [
+        {
+          "Name": "上午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:30:00",
+          "EndTime": "14:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "下午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "17:30:00",
+          "EndTime": "20:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "公休日",
+          "Description": "",
+          "ServiceDays": [
+            "Tuesday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000006",
+      "RestaurantName": "集集火車票餅",
+      "ServiceTimes": [
+        {
+          "Name": "永久停止",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000007",
+      "RestaurantName": "橋頭邊肉圓",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "10:30:00",
+          "EndTime": "21:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000008",
+      "RestaurantName": "青山食堂",
+      "ServiceTimes": [
+        {
+          "Name": "上午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "07:00:00",
+          "EndTime": "09:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "中午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "14:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "下午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "17:00:00",
+          "EndTime": "20:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000009",
+      "RestaurantName": "一億香蕉冰淇淋",
+      "ServiceTimes": [
+        {
+          "Name": "平日營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "StartTime": "09:00:00",
+          "EndTime": "18:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "假日營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "08:30:00",
+          "EndTime": "19:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000010",
+      "RestaurantName": "經典生活飲食",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "16:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "公休日",
+          "Description": "",
+          "ServiceDays": [
+            "Tuesday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000011",
+      "RestaurantName": "蜂蜜青草茶",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "08:00:00",
+          "EndTime": "16:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000012",
+      "RestaurantName": "國姓鄉村風味民宿餐廳",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "09:00:00",
+          "EndTime": "20:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000013",
+      "RestaurantName": "隨意食堂",
+      "ServiceTimes": [
+        {
+          "Name": "上午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:30:00",
+          "EndTime": "14:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "下午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "17:00:00",
+          "EndTime": "20:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "公休日",
+          "Description": "",
+          "ServiceDays": [
+            "Wednesday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000014",
+      "RestaurantName": "八張牛肉麵",
+      "ServiceTimes": [
+        {
+          "Name": "上午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "StartTime": "10:30:00",
+          "EndTime": "14:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "下午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "StartTime": "16:30:00",
+          "EndTime": "20:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "公休日",
+          "Description": "",
+          "ServiceDays": [
+            "Sunday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000015",
+      "RestaurantName": "鹿谷阿三全筍餐館",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "19:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "公休日",
+          "Description": "",
+          "ServiceDays": [
+            "Wednesday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000016",
+      "RestaurantName": "竹山煎餃",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "05:00:00",
+          "EndTime": "13:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "公休日",
+          "Description": "",
+          "ServiceDays": [
+            "Wednesday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000017",
+      "RestaurantName": "水里羊肉王餐廳",
+      "ServiceTimes": [
+        {
+          "Name": "上午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "14:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "下午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "16:30:00",
+          "EndTime": "19:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "公休日",
+          "Description": "",
+          "ServiceDays": [
+            "Wednesday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000018",
+      "RestaurantName": "台灣國姓咖啡館",
+      "ServiceTimes": [
+        {
+          "Name": "永久停止",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000019",
+      "RestaurantName": "溪頭和雅谷餐廳",
+      "ServiceTimes": [
+        {
+          "Name": "平日營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "19:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "假日營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "20:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "公休日",
+          "Description": "",
+          "ServiceDays": [
+            "Thursday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000020",
+      "RestaurantName": "18度C巧克力工房",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "10:00:00",
+          "EndTime": "20:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000021",
+      "RestaurantName": "小上海現炒",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "10:00:00",
+          "EndTime": "21:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "公休日",
+          "Description": "",
+          "ServiceDays": [
+            "Thursday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000022",
+      "RestaurantName": "樂涼園藝餐廳",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "19:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "公休日",
+          "Description": "",
+          "ServiceDays": [
+            "Tuesday",
+            "Wednesday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000023",
+      "RestaurantName": "王品桂花酸梅湯",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "09:30:00",
+          "EndTime": "18:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "公休日",
+          "Description": "",
+          "ServiceDays": [
+            "Tuesday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000024",
+      "RestaurantName": "榕樹下扣仔嗲",
+      "ServiceTimes": [
+        {
+          "Name": "平日營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "08:30:00",
+          "EndTime": "19:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "假日營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "08:30:00",
+          "EndTime": "20:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000025",
+      "RestaurantName": "春水岸",
+      "ServiceTimes": [
+        {
+          "Name": "上午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "14:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "下午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "17:00:00",
+          "EndTime": "21:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "公休日",
+          "Description": "",
+          "ServiceDays": [
+            "Wednesday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000026",
+      "RestaurantName": "大漢茶語",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "10:30:00",
+          "EndTime": "22:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "公休日",
+          "Description": "",
+          "ServiceDays": [
+            "Thursday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000027",
+      "RestaurantName": "雙冬好味土雞城",
+      "ServiceTimes": [
+        {
+          "Name": "上午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "14:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "下午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "16:30:00",
+          "EndTime": "20:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000028",
+      "RestaurantName": "花樣千禧海鮮婚宴會館",
+      "ServiceTimes": [
+        {
+          "Name": "上午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "10:30:00",
+          "EndTime": "14:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "下午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "17:00:00",
+          "EndTime": "21:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "特殊營業時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday"
+          ],
+          "StartTime": "09:00:00",
+          "EndTime": "21:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000029",
+      "RestaurantName": "人本自然七彩神仙魚餐廳",
+      "ServiceTimes": [
+        {
+          "Name": "上午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "15:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "下午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "17:00:00",
+          "EndTime": "22:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000030",
+      "RestaurantName": "鼎唐風麻辣鴛鴦火鍋",
+      "ServiceTimes": [
+        {
+          "Name": "上午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "15:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "下午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "17:00:00",
+          "EndTime": "22:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "公休日",
+          "Description": "",
+          "ServiceDays": [
+            "Tuesday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "特殊營業時間",
+          "Description": "",
+          "ServiceDays": [
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "23:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000031",
+      "RestaurantName": "鍋神日式涮涮鍋（草屯店）",
+      "ServiceTimes": [
+        {
+          "Name": "平日營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "15:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "假日營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "17:00:00",
+          "EndTime": "22:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "公休日",
+          "Description": "",
+          "ServiceDays": [
+            "Thursday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000032",
+      "RestaurantName": "花珍饌婚宴景觀餐廳",
+      "ServiceTimes": [
+        {
+          "Name": "上午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "14:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "下午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "17:00:00",
+          "EndTime": "20:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "公休日",
+          "Description": "",
+          "ServiceDays": [
+            "Tuesday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000033",
+      "RestaurantName": "鮮友火鍋草屯店",
+      "ServiceTimes": [
+        {
+          "Name": "平日營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "22:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "假日營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "10:30:00",
+          "EndTime": "22:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000034",
+      "RestaurantName": "肉圓李百年老店",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "09:30:00",
+          "EndTime": "18:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "公休日",
+          "Description": "",
+          "ServiceDays": [
+            "Wednesday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000035",
+      "RestaurantName": "萬壽肉圓",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "10:00:00",
+          "EndTime": "20:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000036",
+      "RestaurantName": "正典牛乳大王",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "10:00:00",
+          "EndTime": "17:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "公休日",
+          "Description": "",
+          "ServiceDays": [
+            "Monday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000037",
+      "RestaurantName": "世華廚藝會館",
+      "ServiceTimes": [
+        {
+          "Name": "永久停止",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000038",
+      "RestaurantName": "肉燥福",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "10:00:00",
+          "EndTime": "20:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "公休日",
+          "Description": "",
+          "ServiceDays": [
+            "Wednesday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000039",
+      "RestaurantName": "久味麻糬本舖",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "05:30:00",
+          "EndTime": "21:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000040",
+      "RestaurantName": "異人館",
+      "ServiceTimes": [
+        {
+          "Name": "永久停止",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000041",
+      "RestaurantName": "石頭日式炭火燒肉",
+      "ServiceTimes": [
+        {
+          "Name": "上午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "14:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "下午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "17:00:00",
+          "EndTime": "20:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "公休日",
+          "Description": "",
+          "ServiceDays": [
+            "Wednesday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000042",
+      "RestaurantName": "梅園餡餅粥",
+      "ServiceTimes": [
+        {
+          "Name": "上午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "14:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "下午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "17:00:00",
+          "EndTime": "19:45:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "公休日",
+          "Description": "",
+          "ServiceDays": [
+            "Monday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000043",
+      "RestaurantName": "日月酒莊 – 小米酒博物館",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "08:30:00",
+          "EndTime": "20:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000044",
+      "RestaurantName": "川前屋",
+      "ServiceTimes": [
+        {
+          "Name": "上午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "14:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "下午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "17:00:00",
+          "EndTime": "21:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "公休日",
+          "Description": "",
+          "ServiceDays": [
+            "Wednesday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000045",
+      "RestaurantName": "微熱山丘",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "10:00:00",
+          "EndTime": "18:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000046",
+      "RestaurantName": "森田創意料理",
+      "ServiceTimes": [
+        {
+          "Name": "上午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "14:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "下午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "17:00:00",
+          "EndTime": "21:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000047",
+      "RestaurantName": "溪頭溪谷餐廳",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "10:30:00",
+          "EndTime": "19:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000048",
+      "RestaurantName": "小春日本懷石料理",
+      "ServiceTimes": [
+        {
+          "Name": "上午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "14:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "下午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "17:00:00",
+          "EndTime": "21:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000049",
+      "RestaurantName": "鹿谷觀光農園民宿餐廳",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "10:00:00",
+          "EndTime": "19:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000050",
+      "RestaurantName": "溪頭福林餐廳",
+      "ServiceTimes": [
+        {
+          "Name": "上午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "14:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "下午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "16:00:00",
+          "EndTime": "20:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "公休日",
+          "Description": "",
+          "ServiceDays": [
+            "Tuesday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000051",
+      "RestaurantName": "銀杏景觀餐廳",
+      "ServiceTimes": [
+        {
+          "Name": "平日營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "StartTime": "10:00:00",
+          "EndTime": "15:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "假日營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "08:30:00",
+          "EndTime": "15:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "公休日",
+          "Description": "",
+          "ServiceDays": [
+            "Thursday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000052",
+      "RestaurantName": "世傳魷魚羹",
+      "ServiceTimes": [
+        {
+          "Name": "平日營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "19:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "假日營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "20:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000053",
+      "RestaurantName": "至膳園餐廳",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "19:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "公休日",
+          "Description": "",
+          "ServiceDays": [
+            "Wednesday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000054",
+      "RestaurantName": "富隆莊餐廳",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "19:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "公休日",
+          "Description": "",
+          "ServiceDays": [
+            "Tuesday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000055",
+      "RestaurantName": "金上園餐廳",
+      "ServiceTimes": [
+        {
+          "Name": "上午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "10:00:00",
+          "EndTime": "14:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "下午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "17:00:00",
+          "EndTime": "20:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000056",
+      "RestaurantName": "伯利恆茶藝餐廳",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "09:30:00",
+          "EndTime": "18:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000057",
+      "RestaurantName": "可妮小屋",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "09:00:00",
+          "EndTime": "17:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000058",
+      "RestaurantName": "台一楓樺卉館-南芳花園宴會廳",
+      "ServiceTimes": [
+        {
+          "Name": "上午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "07:00:00",
+          "EndTime": "09:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "中午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "14:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "下午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "17:30:00",
+          "EndTime": "20:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000059",
+      "RestaurantName": "竹棧餐廳",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "19:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "公休日",
+          "Description": "",
+          "ServiceDays": [
+            "Wednesday",
+            "Thursday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000060",
+      "RestaurantName": "竹山捲仔粿",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "07:50:00",
+          "EndTime": "18:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "特殊營業時間",
+          "Description": "",
+          "ServiceDays": [
+            "Tuesday"
+          ],
+          "StartTime": "06:50:00",
+          "EndTime": "18:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000061",
+      "RestaurantName": "麒麟潭湖濱簡餐",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "09:00:00",
+          "EndTime": "20:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000062",
+      "RestaurantName": "金都餐廳",
+      "ServiceTimes": [
+        {
+          "Name": "上午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "14:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "下午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "17:00:00",
+          "EndTime": "21:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000063",
+      "RestaurantName": "大埔鐵板燒",
+      "ServiceTimes": [
+        {
+          "Name": "平日上午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "14:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "平日下午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "StartTime": "17:00:00",
+          "EndTime": "01:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "假日營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "01:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000064",
+      "RestaurantName": "鷺鷥的家",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "12:00:00",
+          "EndTime": "17:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "公休日",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000065",
+      "RestaurantName": "溪頭青年活動中心餐廳",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "09:00:00",
+          "EndTime": "20:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000066",
+      "RestaurantName": "永光堂大補蛋",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "06:00:00",
+          "EndTime": "18:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000067",
+      "RestaurantName": "有田日本料理",
+      "ServiceTimes": [
+        {
+          "Name": "上午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:30:00",
+          "EndTime": "14:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "下午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "17:00:00",
+          "EndTime": "21:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "公休日",
+          "Description": "",
+          "ServiceDays": [
+            "Monday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000068",
+      "RestaurantName": "口福小吃部",
+      "ServiceTimes": [
+        {
+          "Name": "上午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "10:30:00",
+          "EndTime": "14:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "下午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "16:30:00",
+          "EndTime": "19:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "公休日",
+          "Description": "",
+          "ServiceDays": [
+            "Wednesday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000069",
+      "RestaurantName": "鹿鼎莊",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "10:00:00",
+          "EndTime": "20:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000070",
+      "RestaurantName": "古早味碗粿",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "06:00:00",
+          "EndTime": "13:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000071",
+      "RestaurantName": "孟宗山莊中餐廳",
+      "ServiceTimes": [
+        {
+          "Name": "上午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:30:00",
+          "EndTime": "14:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "下午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "17:30:00",
+          "EndTime": "20:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000072",
+      "RestaurantName": "竹山廟口蚵仔煎",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "05:00:00",
+          "EndTime": "13:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "公休日",
+          "Description": "",
+          "ServiceDays": [
+            "Wednesday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000073",
+      "RestaurantName": "福得美食廣場",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "10:00:00",
+          "EndTime": "18:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000074",
+      "RestaurantName": "溪頭翠谷餐廳",
+      "ServiceTimes": [
+        {
+          "Name": "平日營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "StartTime": "10:00:00",
+          "EndTime": "19:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "假日營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "10:00:00",
+          "EndTime": "20:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000075",
+      "RestaurantName": "吉祥樓餐廳",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "10:30:00",
+          "EndTime": "18:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000076",
+      "RestaurantName": "竹山蕃薯爌窯農場",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "08:00:00",
+          "EndTime": "17:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000077",
+      "RestaurantName": "朝霧渡假餐飲小棧",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "08:00:00",
+          "EndTime": "19:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000078",
+      "RestaurantName": "阿森臭豆腐蚵仔麵線",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "17:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000079",
+      "RestaurantName": "琳家元香蕉酥",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "18:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000080",
+      "RestaurantName": "金竹味餐廳",
+      "ServiceTimes": [
+        {
+          "Name": "上午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "14:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "下午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "17:00:00",
+          "EndTime": "20:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000081",
+      "RestaurantName": "水里二坪枝仔冰",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "09:00:00",
+          "EndTime": "18:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000082",
+      "RestaurantName": "大輅小館",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "19:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000083",
+      "RestaurantName": "好口味番薯包特產行",
+      "ServiceTimes": [
+        {
+          "Name": "永久停止",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000084",
+      "RestaurantName": "鄭記韭菜盒",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "05:30:00",
+          "EndTime": "10:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000085",
+      "RestaurantName": "媽祖廟口米糕",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "05:00:00",
+          "EndTime": "12:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "公休日",
+          "Description": "",
+          "ServiceDays": [
+            "Tuesday",
+            "Wednesday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000086",
+      "RestaurantName": "阿輝伯碳烤番薯",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "19:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000087",
+      "RestaurantName": "北港香菇肉羹",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "08:00:00",
+          "EndTime": "18:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "公休日",
+          "Description": "",
+          "ServiceDays": [
+            "Tuesday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000088",
+      "RestaurantName": "竹山一口香腸",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "06:50:00",
+          "EndTime": "18:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000089",
+      "RestaurantName": "車站前蛋餅",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "06:00:00",
+          "EndTime": "12:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376480000A_000090",
+      "RestaurantName": "台灣小吃",
+      "ServiceTimes": [
+        {
+          "Name": "上午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:30:00",
+          "EndTime": "14:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "下午營運時間",
+          "Description": "",
+          "ServiceDays": [
+            "Monday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "16:00:00",
+          "EndTime": "20:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "公休日",
+          "Description": "",
+          "ServiceDays": [
+            "Tuesday"
+          ],
+          "StartTime": "00:00:00",
+          "EndTime": "00:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2023-06-30T17:30:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000038",
+      "RestaurantName": "微風東岸",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": null,
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "22:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-01T12:38:13"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000039",
+      "RestaurantName": "仁愛市場",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "特定公休日另行公告；營業時間依各店家營業時間公告。",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "08:00:00",
+          "EndTime": "19:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:05:07"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000040",
+      "RestaurantName": "委託行商圈",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "商圈店家以各店營業時間為主。",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "01:00:00",
+          "EndTime": "12:59:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:05:24"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000041",
+      "RestaurantName": "基隆廟口夜市",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": null,
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "01:00:00",
+          "EndTime": "12:59:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:05:45"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000042",
+      "RestaurantName": "和平島觀光漁市",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間（週一至週五）",
+          "Description": null,
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "StartTime": "08:00:00",
+          "EndTime": "12:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "營運時間（週六、週日）",
+          "Description": null,
+          "ServiceDays": [
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "08:00:00",
+          "EndTime": "16:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-28T14:14:51"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000075",
+      "RestaurantName": "連珍糕餅店",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": null,
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "08:00:00",
+          "EndTime": "21:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:06:01"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000076",
+      "RestaurantName": "泉利米香",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": null,
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "09:00:00",
+          "EndTime": "21:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:06:42"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000077",
+      "RestaurantName": "基隆廟口金興蔴粩",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "週二公休。",
+          "ServiceDays": [
+            "Monday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "09:00:00",
+          "EndTime": "21:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:07:03"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000078",
+      "RestaurantName": "Bonjour朋廚烘焙坊",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": null,
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "09:00:00",
+          "EndTime": "21:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:07:21"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000079",
+      "RestaurantName": "溫莎堡烘培坊",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": null,
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "08:30:00",
+          "EndTime": "21:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:07:39"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000080",
+      "RestaurantName": "大方合展有限公司",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間（八斗邀友善餐廳）",
+          "Description": "採預約制。",
+          "ServiceDays": [
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "09:00:00",
+          "EndTime": "18:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "營運時間（阿里棒棒假日門市）",
+          "Description": "阿里棒棒假日門市，位於正濱路96號。",
+          "ServiceDays": [
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "15:00:00",
+          "EndTime": "18:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:08:03"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000081",
+      "RestaurantName": "心干寶貝",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": null,
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "10:00:00",
+          "EndTime": "18:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:08:40"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000082",
+      "RestaurantName": "漁品軒海鮮木桶魚餐廳",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": null,
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "09:00:00",
+          "EndTime": "21:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:09:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000083",
+      "RestaurantName": "蔡技食品",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間（週三）",
+          "Description": null,
+          "ServiceDays": [
+            "Wednesday"
+          ],
+          "StartTime": "13:00:00",
+          "EndTime": "20:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "營運時間（週三以外）",
+          "Description": null,
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "20:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:09:27"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000084",
+      "RestaurantName": "食之飴",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "營業時間依臉書公告；請事先預約。",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "09:30:00",
+          "EndTime": "18:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:09:46"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000085",
+      "RestaurantName": "岑品事業股份有限公司",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間（5月～10月）",
+          "Description": null,
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "08:00:00",
+          "EndTime": "19:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "營運時間（11月～4月）",
+          "Description": null,
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "08:00:00",
+          "EndTime": "18:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:10:54"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000086",
+      "RestaurantName": "珍味香餅店",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": null,
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "08:00:00",
+          "EndTime": "21:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:11:14"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000087",
+      "RestaurantName": "耀集食品",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": null,
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "StartTime": "08:00:00",
+          "EndTime": "16:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:11:35"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000088",
+      "RestaurantName": "江福記餅店",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": null,
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "09:00:00",
+          "EndTime": "21:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:11:56"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000090",
+      "RestaurantName": "美滋客窯烤披薩",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": null,
+          "ServiceDays": [
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:30:00",
+          "EndTime": "21:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:12:33"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000091",
+      "RestaurantName": "河豚很多",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間（週一、三、四、五午餐）",
+          "Description": null,
+          "ServiceDays": [
+            "Monday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "StartTime": "11:30:00",
+          "EndTime": "14:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "營運時間（週六、日午餐）",
+          "Description": null,
+          "ServiceDays": [
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:30:00",
+          "EndTime": "15:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "營運時間（晚餐）",
+          "Description": null,
+          "ServiceDays": [
+            "Monday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "17:00:00",
+          "EndTime": "21:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:13:10"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000092",
+      "RestaurantName": "陞豪鍋物",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": null,
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "22:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:13:31"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000094",
+      "RestaurantName": "擇食居酒屋",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間（週一至週五）",
+          "Description": "營業至00:00；另 00:30–01:00 營業。",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "StartTime": "17:30:00",
+          "EndTime": "23:59:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "營運時間（週六、週日）",
+          "Description": "營業至00:00；另 00:30–02:00 營業。",
+          "ServiceDays": [
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "17:30:00",
+          "EndTime": "23:59:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:14:01"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000095",
+      "RestaurantName": "圖們咖啡 tuman café",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "週四公休。",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "19:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:14:58"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000096",
+      "RestaurantName": "春興水餃店",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": null,
+          "ServiceDays": [
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "20:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:15:14"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000097",
+      "RestaurantName": "基隆古早味安一大腸圈米粉湯",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "週三休息；營業至00:00。",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "08:30:00",
+          "EndTime": "23:59:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:15:34"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000098",
+      "RestaurantName": "紅豆坊",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "週三公休。",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:30:00",
+          "EndTime": "21:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:15:54"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000099",
+      "RestaurantName": "北芳烤鴨",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間（午餐）",
+          "Description": null,
+          "ServiceDays": [
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "14:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "營運時間（晚餐）",
+          "Description": null,
+          "ServiceDays": [
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "16:00:00",
+          "EndTime": "20:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:16:23"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000100",
+      "RestaurantName": "呈品鵝肉店",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": null,
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "10:30:00",
+          "EndTime": "20:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:17:03"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000101",
+      "RestaurantName": "邦彼諾 Bambino",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": null,
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "21:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:17:20"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000102",
+      "RestaurantName": "劉家50年老店臭豆腐",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "週二公休。",
+          "ServiceDays": [
+            "Monday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "10:30:00",
+          "EndTime": "21:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:17:36"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000103",
+      "RestaurantName": "後山海景咖啡",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": null,
+          "ServiceDays": [
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:30:00",
+          "EndTime": "23:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:17:56"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000104",
+      "RestaurantName": "虎仔山休閒咖啡館",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "週三公休。",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "22:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:18:16"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000105",
+      "RestaurantName": "春川韓式小館",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間（午餐）",
+          "Description": null,
+          "ServiceDays": [
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "StartTime": "11:30:00",
+          "EndTime": "14:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "營運時間（晚餐）",
+          "Description": null,
+          "ServiceDays": [
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "StartTime": "16:30:00",
+          "EndTime": "20:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:19:03"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000106",
+      "RestaurantName": "宋家味兒",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": null,
+          "ServiceDays": [
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:30:00",
+          "EndTime": "20:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:19:23"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000107",
+      "RestaurantName": "李ㄚ哥藥燉排骨/臭豆腐",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "週六公休。",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "23:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:19:42"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000108",
+      "RestaurantName": "不老田蔬食咖啡坊",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": null,
+          "ServiceDays": [
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "10:30:00",
+          "EndTime": "23:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:19:59"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000109",
+      "RestaurantName": "幸福10號店",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": null,
+          "ServiceDays": [
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "StartTime": "11:30:00",
+          "EndTime": "17:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:20:39"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000110",
+      "RestaurantName": "無名鍋",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": null,
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:30:00",
+          "EndTime": "22:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:21:00"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000111",
+      "RestaurantName": "小樽食堂",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "營業至隔日 01:00；週二公休。",
+          "ServiceDays": [
+            "Monday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "18:00:00",
+          "EndTime": "23:59:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:21:20"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000112",
+      "RestaurantName": "義美石頭火鍋",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": null,
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "16:30:00",
+          "EndTime": "23:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:21:38"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000113",
+      "RestaurantName": "HND好日子美式海鮮餐廳",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間（週五）",
+          "Description": null,
+          "ServiceDays": [
+            "Friday"
+          ],
+          "StartTime": "12:00:00",
+          "EndTime": "21:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "營運時間（週六、週日）",
+          "Description": null,
+          "ServiceDays": [
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:30:00",
+          "EndTime": "21:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:22:04"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000114",
+      "RestaurantName": "暖暖的",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間（午餐）",
+          "Description": null,
+          "ServiceDays": [
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "StartTime": "11:30:00",
+          "EndTime": "14:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "營運時間（晚餐）",
+          "Description": null,
+          "ServiceDays": [
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "StartTime": "17:00:00",
+          "EndTime": "20:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:22:51"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000115",
+      "RestaurantName": "橋頭排骨麵碇內店",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間（日間）",
+          "Description": null,
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "StartTime": "09:00:00",
+          "EndTime": "14:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "營運時間（傍晚，週一至週五）",
+          "Description": null,
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "StartTime": "17:00:00",
+          "EndTime": "19:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:23:19"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000116",
+      "RestaurantName": "七堵咖哩麵",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "週二公休。",
+          "ServiceDays": [
+            "Monday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "21:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:23:40"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000117",
+      "RestaurantName": "宣騰莊",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間（午餐）",
+          "Description": null,
+          "ServiceDays": [
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "13:50:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "營運時間（週二至週五晚餐）",
+          "Description": null,
+          "ServiceDays": [
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "StartTime": "17:00:00",
+          "EndTime": "20:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "營運時間（週六、週日晚餐）",
+          "Description": null,
+          "ServiceDays": [
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "17:00:00",
+          "EndTime": "20:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:24:30"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000118",
+      "RestaurantName": "三奇壹號咖啡館",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": null,
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "12:00:00",
+          "EndTime": "19:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:24:50"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000119",
+      "RestaurantName": "熊豆咖啡",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "週二、週三公休。",
+          "ServiceDays": [
+            "Monday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "13:00:00",
+          "EndTime": "19:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:25:08"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000120",
+      "RestaurantName": "美有計劃 Café",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "週三公休。",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "20:30:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:25:28"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000121",
+      "RestaurantName": "基隆港好食城",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間（平日）",
+          "Description": null,
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "StartTime": "11:00:00",
+          "EndTime": "22:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        },
+        {
+          "Name": "營運時間（假日）",
+          "Description": null,
+          "ServiceDays": [
+            "Saturday",
+            "Sunday",
+            "PublicHolidays"
+          ],
+          "StartTime": "10:30:00",
+          "EndTime": "22:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:26:12"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000122",
+      "RestaurantName": "流浪頭牛肉一條街",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "開放式街區，各店家營業時間不同。",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "01:00:00",
+          "EndTime": "12:59:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-28T10:32:08"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000123",
+      "RestaurantName": "崁仔頂漁市",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "詳情請查詢「崁仔頂魚市年度公休日期表」。",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "01:00:00",
+          "EndTime": "07:00:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:26:32"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000124",
+      "RestaurantName": "孝三路",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "開放式街區，各店家營業時間不同。",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "01:00:00",
+          "EndTime": "12:59:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-28T10:32:24"
+    },
+    {
+      "RestaurantID": "Restaurant_376570000A_000125",
+      "RestaurantName": "八斗子觀光漁港",
+      "ServiceTimes": [
+        {
+          "Name": "營運時間",
+          "Description": "各店家營業時間請各別查詢。",
+          "ServiceDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "StartTime": "01:00:00",
+          "EndTime": "12:59:00",
+          "EffectiveDate": null,
+          "ExpireDate": null
+        }
+      ],
+      "UpdateTime": "2026-10-27T16:26:52"
+    }
+  ]
+}
