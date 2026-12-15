@@ -2,7 +2,7 @@
  * - App 外殼與路線索引：預先快取，離線也能開
  * - 路線詳情 data/r/*.json、吃貨索引：看過就存（離線可再看）
  * - 地圖圖磚、OSRM 路線服務：一律直接連線，不預先下載也不另外快取（遵守 OSM / FOSSGIS 使用政策）*/
-const VERSION = 'qishi-v2';
+const VERSION = 'qishi-v3';
 const DATA = 'qishi-data-v1';
 const SHELL = ['./', 'index.html', 'css/app.css', 'js/app.js', 'js/hours.js', 'js/ga-worker.js', 'vendor/leaflet/leaflet.js', 'vendor/leaflet/leaflet.css', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'data/routes.json', 'data/stats.json'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
