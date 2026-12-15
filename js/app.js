@@ -245,7 +245,7 @@ function pick(title, opts, cur, cb, note) {
 let bigMap = null, ovLayers = [[], [], []], ovShown = [true, true, true], locMarker = null;
 async function initBigMap() {
   if (bigMap) { setTimeout(() => bigMap.invalidateSize(), 50); return; }
-  bigMap = makeMap('bigMap');
+  bigMap = makeMap('bigMap', { renderer: L.canvas({ tolerance: 10 }) }); // 只用一個畫布，避免定位點的畫布蓋住路線、點不到
   $('#fabLocate').innerHTML = I.locate;
   $('#mapLegend').innerHTML = SRC.map((s, i) => `<button data-i="${i}"><i style="background:${s.color}"></i>${s.label}</button>`).join('');
   $('#mapLegend').addEventListener('click', (e) => {
@@ -255,19 +255,18 @@ async function initBigMap() {
   toast('載入全台路線中…');
   try {
     const ov = await getJSON('data/overview.json');
-    const renderer = L.canvas({ tolerance: 8 });
     const groups = [[], [], []];
     for (const [id, parts] of ov) {
       const r = BYID.get(id); if (!r) continue;
       const lines = parts.map(p => decode(p));
-      const pl = L.polyline(lines, { color: SRC[r.s].color, weight: r.s === 2 ? 2.5 : 3.5, opacity: .85, renderer });
+      const pl = L.polyline(lines, { color: SRC[r.s].color, weight: r.s === 2 ? 2.5 : 3.5, opacity: .85 });
       pl.on('click', (e) => { L.DomEvent.stop(e); peek(r, pl); });
       groups[r.s].push(pl);
     }
     // 先畫縣市路網，再畫路網與精選（較重要的在上層）
     [2, 1, 0].forEach(i => { groups[i].forEach(l => l.addTo(bigMap)); ovLayers[i] = groups[i]; });
   } catch (e) { toast('路線圖載入失敗，請稍後再試'); }
-  bigMap.on('click', () => { $('#mapPeek').hidden = true; if (peekHL) { peekHL.setStyle({ weight: peekHL._w }); peekHL = null; } });
+  bigMap.on('click', () => { $('#mapPeek').hidden = true; updateBasket(); if (peekHL) { peekHL.setStyle({ weight: peekHL._w }); peekHL = null; } });
   $('#fabLocate').onclick = () => locate((p) => {
     if (locMarker) locMarker.remove();
     locMarker = L.circleMarker(p, { radius: 8, color: '#fff', weight: 3, fillColor: '#2563eb', fillOpacity: 1 }).addTo(bigMap);
@@ -280,7 +279,7 @@ let peekHL = null;
 function peek(r, pl) {
   if (peekHL) peekHL.setStyle({ weight: peekHL._w });
   pl._w = pl.options.weight; pl.setStyle({ weight: 7 }); pl.bringToFront(); peekHL = pl;
-  $('#mapPeek').innerHTML = routeCard(r); $('#mapPeek').hidden = false;
+  $('#mapPeek').innerHTML = routeCard(r); $('#mapPeek').hidden = false; $('#basketBtn').hidden = true;
 }
 function distToBox(p, b) { const la = Math.min(Math.max(p[0], b[0]), b[2]), lo = Math.min(Math.max(p[1], b[1]), b[3]); return hav(p, [la, lo]); }
 function locate(cb) {
@@ -296,7 +295,7 @@ async function openRoute(id, params) {
   const meta = BYID.get(id);
   $('#routeBody').innerHTML = `<div class="empty">載入路線中…</div>`;
   $('#btnBack').innerHTML = I.back; $('#btnShare').innerHTML = I.share;
-  try { R = await loadRoute(id); } catch (e) { R = null; if (rMap) { rLayers.clearLayers(); rMap.closePopup(); rMap.setView([23.7, 121], 7); } $('#btnFav').hidden = $('#btnShare').hidden = true; $('#routeBody').innerHTML = `<div class="empty"><b>找不到這條路線</b>可能已從資料來源移除，或目前離線且尚未存過。</div><a class="btn" href="#/" style="text-decoration:none">回到全部路線</a>`; return; }
+  try { R = await loadRoute(id); } catch (e) { R = null; if (rMap) { rLayers.clearLayers(); rMap.closePopup(); setTimeout(() => { rMap.invalidateSize(); rMap.setView([23.7, 121], 7); }, 50); } $('#btnFav').hidden = $('#btnShare').hidden = true; $('#routeBody').innerHTML = `<div class="empty"><b>找不到這條路線</b>可能已從資料來源移除，或目前離線且尚未存過。</div><a class="btn" href="#/" style="text-decoration:none">回到全部路線</a>`; return; }
   R.meta = meta || {}; $('#btnFav').hidden = $('#btnShare').hidden = false;
   foodFilter = { cat: '', open: false, off: false }; supFilter = ''; foodLimit = 60; poiTab = params.get('tab') || 'food';
   if (!rMap) { rMap = makeMap('routeMap'); rLayers = L.layerGroup().addTo(rMap); }
@@ -510,7 +509,7 @@ function basketToggle(f) {
 }
 function updateBasket() {
   const b = $('#basketBtn'); const n = me.basket.length;
-  b.hidden = !n || current === 'plan' || current === 'me';
+  b.hidden = !n || current === 'plan' || current === 'me' || (current === 'map' && !$('#mapPeek').hidden);
   b.innerHTML = `${I.bowl}吃貨清單 ${n} 家・排路線`;
 }
 
