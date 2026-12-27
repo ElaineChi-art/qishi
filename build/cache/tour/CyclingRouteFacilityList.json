@@ -1,5 +1,5 @@
 ﻿{
-  "UpdateTime": "2026-12-15T02:30:40+08:00",
+  "UpdateTime": "2026-12-26T14:30:42+08:00",
   "UpdateInterval": 86400,
   "Language": "Zh_tw",
   "ProviderID": "A15010000H",
@@ -5377,7 +5377,7 @@
           "Description": ""
         }
       ],
-      "UpdateTime": "2026-12-15T00:15:08"
+      "UpdateTime": "2026-12-24T12:15:09"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15010400H_000101",
@@ -6005,7 +6005,7 @@
           "Description": ""
         }
       ],
-      "UpdateTime": "2026-12-15T00:15:08"
+      "UpdateTime": "2026-12-24T12:15:09"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15010600H_000100",
@@ -6507,7 +6507,7 @@
           "Description": ""
         }
       ],
-      "UpdateTime": "2026-12-15T00:05:06"
+      "UpdateTime": "2026-12-24T12:05:07"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15010600H_000101",
@@ -7009,7 +7009,7 @@
           "Description": ""
         }
       ],
-      "UpdateTime": "2026-12-15T00:05:06"
+      "UpdateTime": "2026-12-24T12:05:07"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15010600H_000102",
@@ -7511,7 +7511,7 @@
           "Description": ""
         }
       ],
-      "UpdateTime": "2026-12-15T00:05:06"
+      "UpdateTime": "2026-12-24T12:05:07"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15010600H_000103",
@@ -8013,7 +8013,7 @@
           "Description": ""
         }
       ],
-      "UpdateTime": "2026-12-15T00:05:06"
+      "UpdateTime": "2026-12-24T12:05:07"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15010600H_000104",
@@ -8515,7 +8515,7 @@
           "Description": ""
         }
       ],
-      "UpdateTime": "2026-12-15T00:05:06"
+      "UpdateTime": "2026-12-24T12:05:07"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15010600H_000200",
@@ -8999,12 +8999,138 @@
           "Description": ""
         }
       ],
-      "UpdateTime": "2026-12-15T00:05:06"
+      "UpdateTime": "2026-12-24T12:05:07"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15010600H_000201",
       "CyclingRouteName": "日月潭自行車道－向山段(支線)",
       "Facilities": [
+        {
+          "CyclingRouteFacilityID": "CyclingRoute_A15010600H_000201_FAC_0040",
+          "CyclingRouteFacilityName": "警告標誌",
+          "CyclingRouteFacilityClass": 103,
+          "PositionLat": 23.854811,
+          "PositionLon": 120.902736,
+          "PostalAddress": null,
+          "Description": ""
+        },
+        {
+          "CyclingRouteFacilityID": "CyclingRoute_A15010600H_000201_FAC_0041",
+          "CyclingRouteFacilityName": "休憩點",
+          "CyclingRouteFacilityClass": 201,
+          "PositionLat": 23.85473,
+          "PositionLon": 120.902817,
+          "PostalAddress": null,
+          "Description": ""
+        },
+        {
+          "CyclingRouteFacilityID": "CyclingRoute_A15010600H_000201_FAC_0042",
+          "CyclingRouteFacilityName": "休憩點",
+          "CyclingRouteFacilityClass": 201,
+          "PositionLat": 23.85478701,
+          "PositionLon": 120.9023887,
+          "PostalAddress": null,
+          "Description": ""
+        },
+        {
+          "CyclingRouteFacilityID": "CyclingRoute_A15010600H_000201_FAC_0043",
+          "CyclingRouteFacilityName": "警告標誌",
+          "CyclingRouteFacilityClass": 103,
+          "PositionLat": 23.854814,
+          "PositionLon": 120.902253,
+          "PostalAddress": null,
+          "Description": ""
+        },
+        {
+          "CyclingRouteFacilityID": "CyclingRoute_A15010600H_000201_FAC_0044",
+          "CyclingRouteFacilityName": "警告標誌",
+          "CyclingRouteFacilityClass": 103,
+          "PositionLat": 23.85421701,
+          "PositionLon": 120.9021494,
+          "PostalAddress": null,
+          "Description": ""
+        },
+        {
+          "CyclingRouteFacilityID": "CyclingRoute_A15010600H_000201_FAC_0045",
+          "CyclingRouteFacilityName": "休憩點",
+          "CyclingRouteFacilityClass": 201,
+          "PositionLat": 23.85416486,
+          "PositionLon": 120.9022557,
+          "PostalAddress": null,
+          "Description": ""
+        },
+        {
+          "CyclingRouteFacilityID": "CyclingRoute_A15010600H_000201_FAC_0046",
+          "CyclingRouteFacilityName": "警告標誌",
+          "CyclingRouteFacilityClass": 103,
+          "PositionLat": 23.85402245,
+          "PositionLon": 120.9022357,
+          "PostalAddress": null,
+          "Description": ""
+        },
+        {
+          "CyclingRouteFacilityID": "CyclingRoute_A15010600H_000201_FAC_0047",
+          "CyclingRouteFacilityName": "休憩點",
+          "CyclingRouteFacilityClass": 201,
+          "PositionLat": 23.85397558,
+          "PositionLon": 120.9020108,
+          "PostalAddress": null,
+          "Description": ""
+        },
+        {
+          "CyclingRouteFacilityID": "CyclingRoute_A15010600H_000201_FAC_0048",
+          "CyclingRouteFacilityName": "休憩點",
+          "CyclingRouteFacilityClass": 201,
+          "PositionLat": 23.85392558,
+          "PositionLon": 120.9020504,
+          "PostalAddress": null,
+          "Description": ""
+        },
+        {
+          "CyclingRouteFacilityID": "CyclingRoute_A15010600H_000201_FAC_0049",
+          "CyclingRouteFacilityName": "警告標誌",
+          "CyclingRouteFacilityClass": 103,
+          "PositionLat": 23.85358286,
+          "PositionLon": 120.9019541,
+          "PostalAddress": null,
+          "Description": ""
+        },
+        {
+          "CyclingRouteFacilityID": "CyclingRoute_A15010600H_000201_FAC_0050",
+          "CyclingRouteFacilityName": "休憩點",
+          "CyclingRouteFacilityClass": 201,
+          "PositionLat": 23.85353072,
+          "PositionLon": 120.901948,
+          "PostalAddress": null,
+          "Description": ""
+        },
+        {
+          "CyclingRouteFacilityID": "CyclingRoute_A15010600H_000201_FAC_0051",
+          "CyclingRouteFacilityName": "警告標誌",
+          "CyclingRouteFacilityClass": 103,
+          "PositionLat": 23.85348073,
+          "PositionLon": 120.9019174,
+          "PostalAddress": null,
+          "Description": ""
+        },
+        {
+          "CyclingRouteFacilityID": "CyclingRoute_A15010600H_000201_FAC_0052",
+          "CyclingRouteFacilityName": "休憩點",
+          "CyclingRouteFacilityClass": 201,
+          "PositionLat": 23.853293,
+          "PositionLon": 120.901956,
+          "PostalAddress": null,
+          "Description": ""
+        },
+        {
+          "CyclingRouteFacilityID": "CyclingRoute_A15010600H_000201_FAC_0053",
+          "CyclingRouteFacilityName": "方向指示",
+          "CyclingRouteFacilityClass": 102,
+          "PositionLat": 23.8525003,
+          "PositionLon": 120.9015044,
+          "PostalAddress": null,
+          "Description": ""
+        },
         {
           "CyclingRouteFacilityID": "CyclingRoute_A15010600H_000201_FAC_0001",
           "CyclingRouteFacilityName": "方向指示",
@@ -9355,135 +9481,9 @@
           "PositionLon": 120.902894,
           "PostalAddress": null,
           "Description": ""
-        },
-        {
-          "CyclingRouteFacilityID": "CyclingRoute_A15010600H_000201_FAC_0040",
-          "CyclingRouteFacilityName": "警告標誌",
-          "CyclingRouteFacilityClass": 103,
-          "PositionLat": 23.854811,
-          "PositionLon": 120.902736,
-          "PostalAddress": null,
-          "Description": ""
-        },
-        {
-          "CyclingRouteFacilityID": "CyclingRoute_A15010600H_000201_FAC_0041",
-          "CyclingRouteFacilityName": "休憩點",
-          "CyclingRouteFacilityClass": 201,
-          "PositionLat": 23.85473,
-          "PositionLon": 120.902817,
-          "PostalAddress": null,
-          "Description": ""
-        },
-        {
-          "CyclingRouteFacilityID": "CyclingRoute_A15010600H_000201_FAC_0042",
-          "CyclingRouteFacilityName": "休憩點",
-          "CyclingRouteFacilityClass": 201,
-          "PositionLat": 23.85478701,
-          "PositionLon": 120.9023887,
-          "PostalAddress": null,
-          "Description": ""
-        },
-        {
-          "CyclingRouteFacilityID": "CyclingRoute_A15010600H_000201_FAC_0043",
-          "CyclingRouteFacilityName": "警告標誌",
-          "CyclingRouteFacilityClass": 103,
-          "PositionLat": 23.854814,
-          "PositionLon": 120.902253,
-          "PostalAddress": null,
-          "Description": ""
-        },
-        {
-          "CyclingRouteFacilityID": "CyclingRoute_A15010600H_000201_FAC_0044",
-          "CyclingRouteFacilityName": "警告標誌",
-          "CyclingRouteFacilityClass": 103,
-          "PositionLat": 23.85421701,
-          "PositionLon": 120.9021494,
-          "PostalAddress": null,
-          "Description": ""
-        },
-        {
-          "CyclingRouteFacilityID": "CyclingRoute_A15010600H_000201_FAC_0045",
-          "CyclingRouteFacilityName": "休憩點",
-          "CyclingRouteFacilityClass": 201,
-          "PositionLat": 23.85416486,
-          "PositionLon": 120.9022557,
-          "PostalAddress": null,
-          "Description": ""
-        },
-        {
-          "CyclingRouteFacilityID": "CyclingRoute_A15010600H_000201_FAC_0046",
-          "CyclingRouteFacilityName": "警告標誌",
-          "CyclingRouteFacilityClass": 103,
-          "PositionLat": 23.85402245,
-          "PositionLon": 120.9022357,
-          "PostalAddress": null,
-          "Description": ""
-        },
-        {
-          "CyclingRouteFacilityID": "CyclingRoute_A15010600H_000201_FAC_0047",
-          "CyclingRouteFacilityName": "休憩點",
-          "CyclingRouteFacilityClass": 201,
-          "PositionLat": 23.85397558,
-          "PositionLon": 120.9020108,
-          "PostalAddress": null,
-          "Description": ""
-        },
-        {
-          "CyclingRouteFacilityID": "CyclingRoute_A15010600H_000201_FAC_0048",
-          "CyclingRouteFacilityName": "休憩點",
-          "CyclingRouteFacilityClass": 201,
-          "PositionLat": 23.85392558,
-          "PositionLon": 120.9020504,
-          "PostalAddress": null,
-          "Description": ""
-        },
-        {
-          "CyclingRouteFacilityID": "CyclingRoute_A15010600H_000201_FAC_0049",
-          "CyclingRouteFacilityName": "警告標誌",
-          "CyclingRouteFacilityClass": 103,
-          "PositionLat": 23.85358286,
-          "PositionLon": 120.9019541,
-          "PostalAddress": null,
-          "Description": ""
-        },
-        {
-          "CyclingRouteFacilityID": "CyclingRoute_A15010600H_000201_FAC_0050",
-          "CyclingRouteFacilityName": "休憩點",
-          "CyclingRouteFacilityClass": 201,
-          "PositionLat": 23.85353072,
-          "PositionLon": 120.901948,
-          "PostalAddress": null,
-          "Description": ""
-        },
-        {
-          "CyclingRouteFacilityID": "CyclingRoute_A15010600H_000201_FAC_0051",
-          "CyclingRouteFacilityName": "警告標誌",
-          "CyclingRouteFacilityClass": 103,
-          "PositionLat": 23.85348073,
-          "PositionLon": 120.9019174,
-          "PostalAddress": null,
-          "Description": ""
-        },
-        {
-          "CyclingRouteFacilityID": "CyclingRoute_A15010600H_000201_FAC_0052",
-          "CyclingRouteFacilityName": "休憩點",
-          "CyclingRouteFacilityClass": 201,
-          "PositionLat": 23.853293,
-          "PositionLon": 120.901956,
-          "PostalAddress": null,
-          "Description": ""
-        },
-        {
-          "CyclingRouteFacilityID": "CyclingRoute_A15010600H_000201_FAC_0053",
-          "CyclingRouteFacilityName": "方向指示",
-          "CyclingRouteFacilityClass": 102,
-          "PositionLat": 23.8525003,
-          "PositionLon": 120.9015044,
-          "PostalAddress": null,
-          "Description": ""
         }
       ],
-      "UpdateTime": "2026-12-15T00:05:06"
+      "UpdateTime": "2026-12-24T12:05:07"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15010600H_000300",
@@ -9661,7 +9661,7 @@
           "Description": ""
         }
       ],
-      "UpdateTime": "2026-12-15T00:05:06"
+      "UpdateTime": "2026-12-24T12:05:07"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15010600H_000400",
@@ -10010,7 +10010,7 @@
           "Description": ""
         }
       ],
-      "UpdateTime": "2026-12-15T00:05:06"
+      "UpdateTime": "2026-12-24T12:05:07"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15010900H_000100",
@@ -10762,7 +10762,7 @@
           "Description": ""
         }
       ],
-      "UpdateTime": "2026-12-15T00:00:07"
+      "UpdateTime": "2026-12-24T12:00:07"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15011000H_000101",
@@ -10985,7 +10985,7 @@
           "Description": ""
         }
       ],
-      "UpdateTime": "2026-12-15T00:00:07"
+      "UpdateTime": "2026-12-24T12:00:07"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15011000H_000102",
@@ -11208,7 +11208,7 @@
           "Description": ""
         }
       ],
-      "UpdateTime": "2026-12-15T00:00:07"
+      "UpdateTime": "2026-12-24T12:00:07"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15011000H_000103",
@@ -11431,7 +11431,7 @@
           "Description": ""
         }
       ],
-      "UpdateTime": "2026-12-15T00:00:07"
+      "UpdateTime": "2026-12-24T12:00:07"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15011000H_000200",
@@ -11618,7 +11618,7 @@
           "Description": ""
         }
       ],
-      "UpdateTime": "2026-12-15T00:00:07"
+      "UpdateTime": "2026-12-24T12:00:07"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15011000H_000201",
@@ -11805,7 +11805,7 @@
           "Description": ""
         }
       ],
-      "UpdateTime": "2026-12-15T00:00:07"
+      "UpdateTime": "2026-12-24T12:00:07"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15011000H_000300",
@@ -12361,7 +12361,7 @@
           "Description": ""
         }
       ],
-      "UpdateTime": "2026-12-15T00:00:07"
+      "UpdateTime": "2026-12-24T12:00:07"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15011300H_000100",
@@ -12890,7 +12890,7 @@
           "Description": ""
         }
       ],
-      "UpdateTime": "2026-12-14T23:10:08"
+      "UpdateTime": "2026-12-23T23:10:13"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15011300H_000102",
@@ -13419,7 +13419,7 @@
           "Description": ""
         }
       ],
-      "UpdateTime": "2026-12-14T23:10:08"
+      "UpdateTime": "2026-12-23T23:10:13"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15011300H_000200",
@@ -13975,7 +13975,7 @@
           "Description": ""
         }
       ],
-      "UpdateTime": "2026-12-14T23:10:08"
+      "UpdateTime": "2026-12-23T23:10:13"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15011300H_000300",
@@ -14090,7 +14090,7 @@
           "Description": ""
         }
       ],
-      "UpdateTime": "2026-12-14T23:10:08"
+      "UpdateTime": "2026-12-23T23:10:13"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15011300H_000400",
@@ -15240,7 +15240,7 @@
           "Description": ""
         }
       ],
-      "UpdateTime": "2026-12-14T23:10:08"
+      "UpdateTime": "2026-12-23T23:10:13"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15011300H_000401",
@@ -16390,7 +16390,7 @@
           "Description": ""
         }
       ],
-      "UpdateTime": "2026-12-14T23:10:08"
+      "UpdateTime": "2026-12-23T23:10:13"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15011300H_000500",
@@ -16559,7 +16559,7 @@
           "Description": ""
         }
       ],
-      "UpdateTime": "2026-12-14T23:10:08"
+      "UpdateTime": "2026-12-23T23:10:13"
     }
   ]
 }

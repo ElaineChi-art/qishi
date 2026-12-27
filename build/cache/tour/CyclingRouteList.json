@@ -1,5 +1,5 @@
 ﻿{
-  "UpdateTime": "2026-12-15T02:30:39+08:00",
+  "UpdateTime": "2026-12-26T14:30:41+08:00",
   "UpdateInterval": 86400,
   "Language": "Zh_tw",
   "ProviderID": "A15010000H",
@@ -2228,7 +2228,7 @@
       "SubCyclingRoutes": [],
       "PartOfCyclingRoute": null,
       "Remarks": "陡坡，腳踏車請牽車步行",
-      "UpdateTime": "2026-12-15T00:15:08+08:00"
+      "UpdateTime": "2026-12-24T12:15:09+08:00"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15010400H_000101",
@@ -2316,7 +2316,7 @@
       "SubCyclingRoutes": [],
       "PartOfCyclingRoute": null,
       "Remarks": "陡坡，腳踏車請牽車步行",
-      "UpdateTime": "2026-12-15T00:15:08+08:00"
+      "UpdateTime": "2026-12-24T12:15:09+08:00"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15010600H_000100",
@@ -2402,7 +2402,7 @@
       "SubCyclingRoutes": [],
       "PartOfCyclingRoute": null,
       "Remarks": "下坡路段，請小心騎乘",
-      "UpdateTime": "2026-12-15T00:05:06+08:00"
+      "UpdateTime": "2026-12-24T12:05:07+08:00"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15010600H_000101",
@@ -2488,7 +2488,7 @@
       "SubCyclingRoutes": [],
       "PartOfCyclingRoute": null,
       "Remarks": "下坡路段，請小心騎乘",
-      "UpdateTime": "2026-12-15T00:05:06+08:00"
+      "UpdateTime": "2026-12-24T12:05:07+08:00"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15010600H_000102",
@@ -2574,7 +2574,7 @@
       "SubCyclingRoutes": [],
       "PartOfCyclingRoute": null,
       "Remarks": "下坡路段，請小心騎乘",
-      "UpdateTime": "2026-12-15T00:05:06+08:00"
+      "UpdateTime": "2026-12-24T12:05:07+08:00"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15010600H_000103",
@@ -2660,7 +2660,7 @@
       "SubCyclingRoutes": [],
       "PartOfCyclingRoute": null,
       "Remarks": "下坡路段，請小心騎乘",
-      "UpdateTime": "2026-12-15T00:05:06+08:00"
+      "UpdateTime": "2026-12-24T12:05:07+08:00"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15010600H_000104",
@@ -2746,7 +2746,7 @@
       "SubCyclingRoutes": [],
       "PartOfCyclingRoute": null,
       "Remarks": "下坡路段，請小心騎乘",
-      "UpdateTime": "2026-12-15T00:05:06+08:00"
+      "UpdateTime": "2026-12-24T12:05:07+08:00"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15010600H_000200",
@@ -2832,7 +2832,7 @@
       "SubCyclingRoutes": [],
       "PartOfCyclingRoute": null,
       "Remarks": "下坡路段，請小心騎乘",
-      "UpdateTime": "2026-12-15T00:05:06+08:00"
+      "UpdateTime": "2026-12-24T12:05:07+08:00"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15010600H_000201",
@@ -2918,7 +2918,7 @@
       "SubCyclingRoutes": [],
       "PartOfCyclingRoute": null,
       "Remarks": "下坡路段，請小心騎乘",
-      "UpdateTime": "2026-12-15T00:05:06+08:00"
+      "UpdateTime": "2026-12-24T12:05:07+08:00"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15010600H_000300",
@@ -3004,7 +3004,7 @@
       "SubCyclingRoutes": [],
       "PartOfCyclingRoute": null,
       "Remarks": "下坡路段，請小心騎乘",
-      "UpdateTime": "2026-12-15T00:05:06+08:00"
+      "UpdateTime": "2026-12-24T12:05:07+08:00"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15010600H_000400",
@@ -3090,7 +3090,7 @@
       "SubCyclingRoutes": [],
       "PartOfCyclingRoute": null,
       "Remarks": "下坡路段，請小心騎乘",
-      "UpdateTime": "2026-12-15T00:05:06+08:00"
+      "UpdateTime": "2026-12-24T12:05:07+08:00"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15010900H_000100",
@@ -3245,7 +3245,7 @@
       "SubCyclingRoutes": [],
       "PartOfCyclingRoute": null,
       "Remarks": "騎乘時請小心",
-      "UpdateTime": "2026-12-15T00:00:07+08:00"
+      "UpdateTime": "2026-12-24T12:00:07+08:00"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15011000H_000101",
@@ -3331,7 +3331,7 @@
       "SubCyclingRoutes": [],
       "PartOfCyclingRoute": null,
       "Remarks": "騎乘時請小心",
-      "UpdateTime": "2026-12-15T00:00:07+08:00"
+      "UpdateTime": "2026-12-24T12:00:07+08:00"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15011000H_000102",
@@ -3417,7 +3417,7 @@
       "SubCyclingRoutes": [],
       "PartOfCyclingRoute": null,
       "Remarks": "騎乘時請小心",
-      "UpdateTime": "2026-12-15T00:00:07+08:00"
+      "UpdateTime": "2026-12-24T12:00:07+08:00"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15011000H_000103",
@@ -3503,7 +3503,7 @@
       "SubCyclingRoutes": [],
       "PartOfCyclingRoute": null,
       "Remarks": "騎乘時請小心",
-      "UpdateTime": "2026-12-15T00:00:07+08:00"
+      "UpdateTime": "2026-12-24T12:00:07+08:00"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15011000H_000200",
@@ -3589,7 +3589,7 @@
       "SubCyclingRoutes": [],
       "PartOfCyclingRoute": null,
       "Remarks": "騎乘時請小心，途中需經過社區，騎乘時需注意來方車輛",
-      "UpdateTime": "2026-12-15T00:00:07+08:00"
+      "UpdateTime": "2026-12-24T12:00:07+08:00"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15011000H_000201",
@@ -3675,7 +3675,7 @@
       "SubCyclingRoutes": [],
       "PartOfCyclingRoute": null,
       "Remarks": "騎乘時請小心，途中需經過社區，騎乘時需注意來方車輛",
-      "UpdateTime": "2026-12-15T00:00:07+08:00"
+      "UpdateTime": "2026-12-24T12:00:07+08:00"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15011000H_000300",
@@ -3761,7 +3761,7 @@
       "SubCyclingRoutes": [],
       "PartOfCyclingRoute": null,
       "Remarks": "部份路段坡度過高，不適合初學幼兒，騎乘時請小心",
-      "UpdateTime": "2026-12-15T00:00:07+08:00"
+      "UpdateTime": "2026-12-24T12:00:07+08:00"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15011000H_000400",
@@ -3847,7 +3847,7 @@
       "SubCyclingRoutes": [],
       "PartOfCyclingRoute": null,
       "Remarks": "騎乘時請小心坡度",
-      "UpdateTime": "2026-12-15T00:00:07+08:00"
+      "UpdateTime": "2026-12-24T12:00:07+08:00"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15011300H_000100",
@@ -3950,7 +3950,7 @@
       "SubCyclingRoutes": [],
       "PartOfCyclingRoute": null,
       "Remarks": "1.例假日隧道內請勿步行進入 2.隧道濕滑，請減速慢行 3.隧道內禁止吸菸",
-      "UpdateTime": "2026-12-14T23:10:08+08:00"
+      "UpdateTime": "2026-12-23T23:10:13+08:00"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15011300H_000102",
@@ -4053,7 +4053,7 @@
       "SubCyclingRoutes": [],
       "PartOfCyclingRoute": null,
       "Remarks": "1.例假日隧道內請勿步行進入 2.隧道濕滑，請減速慢行 3.隧道內禁止吸菸",
-      "UpdateTime": "2026-12-14T23:10:08+08:00"
+      "UpdateTime": "2026-12-23T23:10:13+08:00"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15011300H_000200",
@@ -4156,7 +4156,7 @@
       "SubCyclingRoutes": [],
       "PartOfCyclingRoute": null,
       "Remarks": "1.附近海域屬無人看管水域，請勿游泳戲水 2.沿途少有店家，請備妥食物飲水  3.請備妥戶外防蚊",
-      "UpdateTime": "2026-12-14T23:10:08+08:00"
+      "UpdateTime": "2026-12-23T23:10:13+08:00"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15011300H_000300",
@@ -4259,7 +4259,7 @@
       "SubCyclingRoutes": [],
       "PartOfCyclingRoute": null,
       "Remarks": "1.附近海域屬無人看管水域，請勿游泳戲水 2.沿途少有店家，請備妥食物飲水 3.請備妥戶外防蚊",
-      "UpdateTime": "2026-12-14T23:10:08+08:00"
+      "UpdateTime": "2026-12-23T23:10:13+08:00"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15011300H_000400",
@@ -4362,7 +4362,7 @@
       "SubCyclingRoutes": [],
       "PartOfCyclingRoute": null,
       "Remarks": "1.附近海域屬無人看管水域，請勿游泳戲水 2.沿途少有店家，請備妥食物飲水 3.請備妥戶外防蚊",
-      "UpdateTime": "2026-12-14T23:10:08+08:00"
+      "UpdateTime": "2026-12-23T23:10:13+08:00"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15011300H_000401",
@@ -4465,7 +4465,7 @@
       "SubCyclingRoutes": [],
       "PartOfCyclingRoute": null,
       "Remarks": "1.附近海域屬無人看管水域，請勿游泳戲水 2.沿途少有店家，請備妥食物飲水 3.請備妥戶外防蚊",
-      "UpdateTime": "2026-12-14T23:10:08+08:00"
+      "UpdateTime": "2026-12-23T23:10:13+08:00"
     },
     {
       "CyclingRouteID": "CyclingRoute_A15011300H_000500",
@@ -4568,7 +4568,7 @@
       "SubCyclingRoutes": [],
       "PartOfCyclingRoute": null,
       "Remarks": "1.附近海域屬無人看管水域，請勿游泳戲水 2.請備妥戶外防蚊",
-      "UpdateTime": "2026-12-14T23:10:08+08:00"
+      "UpdateTime": "2026-12-23T23:10:13+08:00"
     }
   ]
 }
